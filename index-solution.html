@@ -1,0 +1,348 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Palestinian Heritage | تراث فلسطين</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Georgia, serif;
+  background: #f8f5ec;
+  color: #333;
+}
+
+header {
+  background: #344c35;
+  color: white;
+  padding: 25px;
+  text-align: center;
+}
+
+header h1 {
+  font-size: 32px;
+  letter-spacing: 2px;
+}
+
+header p {
+  margin-top: 8px;
+  color: #e5d8b8;
+}
+
+nav {
+  background: #263a29;
+  padding: 15px;
+  text-align: center;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 15px;
+  font-size: 15px;
+}
+
+.hero {
+  min-height: 420px;
+  background: linear-gradient(
+    rgba(20,40,25,.55),
+    rgba(20,40,25,.55)
+  ), url('images/palestine.jpg') center/cover;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+  padding: 30px;
+}
+
+.hero h2 {
+  font-size: 45px;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  font-size: 19px;
+  max-width: 600px;
+  line-height: 1.7;
+}
+
+.btn {
+  display: inline-block;
+  background: #b48b4d;
+  color: white;
+  padding: 13px 28px;
+  text-decoration: none;
+  margin-top: 25px;
+  border-radius: 4px;
+  border: none;
+  cursor: pointer;
+}
+
+section {
+  padding: 60px 8%;
+  text-align: center;
+}
+
+.section-title {
+  color: #344c35;
+  font-size: 32px;
+  margin-bottom: 15px;
+}
+
+.intro {
+  max-width: 750px;
+  margin: auto;
+  line-height: 1.8;
+  color: #666;
+}
+
+.products {
+  display: grid;
+  grid-template-columns:
+    repeat(auto-fit, minmax(230px, 1fr));
+  gap: 25px;
+  margin-top: 35px;
+}
+
+.product {
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+  padding-bottom: 25px;
+  box-shadow: 0 3px 12px #00000012;
+}
+
+.product img {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+}
+
+.product h3 {
+  color: #344c35;
+  margin: 18px 10px 10px;
+}
+
+.product p {
+  color: #8b754d;
+  margin: 10px;
+}
+
+.product button {
+  background: #344c35;
+  color: white;
+  padding: 11px 22px;
+  border: none;
+  cursor: pointer;
+  margin-top: 10px;
+  border-radius: 4px;
+}
+
+.product button:hover {
+  background: #b48b4d;
+}
+
+.cart {
+  background: #eae5d7;
+  padding: 25px;
+  margin-top: 35px;
+  border-radius: 8px;
+}
+
+.cart button {
+  background: #344c35;
+  color: white;
+  padding: 12px 25px;
+  border: none;
+  cursor: pointer;
+  margin-top: 15px;
+}
+
+footer {
+  background: #263a29;
+  color: white;
+  text-align: center;
+  padding: 35px;
+  line-height: 2;
+}
+
+@media(max-width:600px) {
+  .hero h2 {
+    font-size: 32px;
+  }
+
+  nav a {
+    display: inline-block;
+    margin: 8px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>تراث فلسطين</h1>
+  <p>PALESTINIAN HERITAGE</p>
+  <p>Tradition • Identity • Beauty</p>
+</header>
+
+<nav>
+  <a href="#home">Home</a>
+  <a href="#about">Our Story</a>
+  <a href="#shop">Shop</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<div class="hero" id="home">
+  <h2>Carry the Heritage</h2>
+  <p>
+    Discover the beauty of Palestine through
+    traditional embroidery, authentic olive oil,
+    and timeless cultural treasures.
+  </p>
+  <a href="#shop" class="btn">Explore Collection</a>
+</div>
+
+<section id="about">
+  <h2 class="section-title">Our Heritage, Our Story</h2>
+  <p class="intro">
+    Palestine is a land of stories, traditions,
+    and generations of craftsmanship.
+    Every embroidered thread, every olive,
+    and every traditional piece carries a story.
+    We celebrate Palestinian culture and bring
+    a piece of its beauty to your home.
+  </p>
+</section>
+
+<section id="shop">
+  <h2 class="section-title">Our Collection</h2>
+  <p class="intro">
+    Discover our carefully selected Palestinian treasures.
+  </p>
+
+  <div class="products">
+
+    <div class="product">
+      <img src="images/kofiya.jpg" alt="Palestinian Kofiya">
+      <h3>Palestinian Kofiya</h3>
+      <p>Traditional Palestinian scarf</p>
+      <p>$20</p>
+      <button onclick="addToCart('Kofiya',20)">
+        Add to Cart
+      </button>
+    </div>
+
+    <div class="product">
+      <img src="images/olive-oil.jpg" alt="Palestinian Olive Oil">
+      <h3>Palestinian Olive Oil</h3>
+      <p>Authentic olive oil</p>
+      <p>$25</p>
+      <button onclick="addToCart('Olive Oil',25)">
+        Add to Cart
+      </button>
+    </div>
+
+    <div class="product">
+      <img src="images/thoub.jpg" alt="Palestinian Thoub">
+      <h3>Traditional Girls' Thoub</h3>
+      <p>Beautiful Palestinian embroidery</p>
+      <p>$65</p>
+      <button onclick="addToCart('Girls Thoub',65)">
+        Add to Cart
+      </button>
+    </div>
+
+  </div>
+
+  <div class="cart">
+    <h2>🛍 Your Shopping Cart</h2>
+    <div id="cart-items">Your cart is empty.</div>
+    <h3 id="total">Total: $0</h3>
+    <button onclick="checkout()">Order on WhatsApp</button>
+  </div>
+</section>
+
+<section id="contact">
+  <h2 class="section-title">Contact Us</h2>
+  <p class="intro">
+    Thank you for supporting Palestinian heritage.
+    Every purchase helps keep our traditions alive.
+  </p>
+</section>
+
+<footer>
+  <h2>تراث فلسطين</h2>
+  <p>Made with love and pride for Palestine 🇵🇸</p>
+  <p>© 2026 Palestinian Heritage. All Rights Reserved.</p>
+</footer>
+
+<script>
+let cart = [];
+let total = 0;
+
+function addToCart(name, price) {
+  cart.push({name, price});
+  total += price;
+  updateCart();
+}
+
+function updateCart() {
+  let items = document.getElementById("cart-items");
+
+  items.innerHTML = "";
+
+  cart.forEach((item, index) => {
+    items.innerHTML += `
+      <p>${item.name} - $${item.price}
+      <button onclick="removeItem(${index})">Remove</button>
+      </p>
+    `;
+  });
+
+  document.getElementById("total").innerText =
+    "Total: $" + total;
+}
+
+function removeItem(index) {
+  total -= cart[index].price;
+  cart.splice(index, 1);
+  updateCart();
+}
+
+function checkout() {
+  if(cart.length === 0) {
+    alert("Your cart is empty!");
+    return;
+  }
+
+  let message = "Hello! I want to order:%0A";
+
+  cart.forEach(item => {
+    message += item.name + " - $" + item.price + "%0A";
+  });
+
+  message += "%0ATotal: $" + total;
+
+  // Replace with your WhatsApp number
+  let phone = "961XXXXXXXX";
+
+  window.open(
+    "https://wa.me/" + phone + "?text=" + message,
+    "_blank"
+  );
+}
+</script>
+
+</body>
+</html>
